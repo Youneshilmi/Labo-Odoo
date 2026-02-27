@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<h2>Liste des produits</h2>
+
+<form method="post" action="/order">
+{% for p in products %}
+  <input type="checkbox" name="products" value="{{ p.id }}">
+  {{ p.name }} - {{ p.list_price }} €<br>
+{% endfor %}
+
+<br>
+<button type="submit">Créer commande</button>
+</form>
+
+</body>
+</html>
